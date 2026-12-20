@@ -243,7 +243,7 @@
     }
 
     .step-badge {
-      display: inline-flex;
+      display: flex;
       align-items: center;
       justify-content: center;
       width: 38px;
@@ -254,19 +254,22 @@
       color: var(--accent);
       font-weight: 800;
       font-size: 1.05rem;
-      margin-bottom: 1rem;
+      margin: 0 auto 1rem;
     }
 
     .step-card h3 {
       font-size: 1.15rem;
       font-weight: 700;
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.55rem;
       color: #ffffff;
+      text-align: center;
     }
 
     .step-card p {
       color: var(--text-muted);
       font-size: 0.95rem;
+      text-align: justify;
+      text-justify: inter-word;
     }
 
     /* Features Grid */
@@ -295,20 +298,24 @@
     .feature-icon {
       font-size: 2rem;
       margin-bottom: 0.75rem;
-      display: inline-block;
+      display: block;
+      text-align: center;
     }
 
     .feature-title {
       font-size: 1.15rem;
       font-weight: 700;
       color: #ffffff;
-      margin-bottom: 0.4rem;
+      margin-bottom: 0.5rem;
+      text-align: center;
     }
 
     .feature-desc {
       font-size: 0.94rem;
       color: var(--text-muted);
       line-height: 1.55;
+      text-align: justify;
+      text-justify: inter-word;
     }
 
     /* Where to use */
