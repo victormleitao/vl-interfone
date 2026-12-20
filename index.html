@@ -91,6 +91,12 @@
       margin: 0 auto 3.8rem;
     }
 
+    .hero-head-block {
+      width: fit-content;
+      max-width: 100%;
+      margin: 0 auto;
+    }
+
     .hero-title-row {
       display: flex;
       align-items: center;
@@ -139,8 +145,11 @@
     .hero p {
       font-size: clamp(1.02rem, 2.2vw, 1.2rem);
       color: var(--text-muted);
-      max-width: 650px;
-      margin: 0 auto 2rem;
+      width: 0;
+      min-width: 100%;
+      text-align: justify;
+      text-justify: inter-word;
+      margin: 0 0 2rem;
     }
 
     .hero-actions {
@@ -432,15 +441,17 @@
     </header>
 
     <section class="hero">
-      <div class="hero-title-row">
-        <div class="hero-icon-wrap">
-          <img src="icon.png" alt="Ícone VL Interfone">
+      <div class="hero-head-block">
+        <div class="hero-title-row">
+          <div class="hero-icon-wrap">
+            <img src="icon.png" alt="Ícone VL Interfone">
+          </div>
+          <h1>Interfone Inteligente por QR Code</h1>
         </div>
-        <h1>Interfone Inteligente por QR Code</h1>
+        <p>
+          Sem fios, sem aparelho físico e sem complicação. O visitante aponta a câmera do celular para a placa na entrada e chama você diretamente no aplicativo, com áudio e vídeo em tempo real.
+        </p>
       </div>
-      <p>
-        Sem fios, sem aparelho físico e sem complicação. O visitante aponta a câmera do celular para a placa na entrada e chama você diretamente no aplicativo, com áudio e vídeo em tempo real.
-      </p>
       <div class="hero-actions">
         <a class="btn-whatsapp" href="https://wa.me/5583921405160?text=Ol%C3%A1!%20Gostei%20do%20VL%20Interfone%20e%20gostaria%20de%20adquirir." target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
