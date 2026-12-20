@@ -58,28 +58,30 @@
       padding: 2.2rem 1.25rem 3.5rem;
     }
 
-    /* Top bar */
-    .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      margin-bottom: 2.8rem;
-      flex-wrap: wrap;
+    /* Header / Brand Logo (igual ao padrão VL Launcher) */
+    .top-header {
+      text-align: center;
+      margin-bottom: 1.8rem;
     }
 
-    .brand-mini {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.75rem;
+    .brand-logo-link {
+      display: inline-block;
       text-decoration: none;
-      color: var(--text);
     }
 
-    .brand-mini img {
-      height: 36px;
-      width: auto;
-      filter: drop-shadow(0 6px 16px rgba(56, 189, 248, 0.25));
+    .brand-logo {
+      width: 240px;
+      max-width: 85%;
+      height: auto;
+      display: block;
+      margin: 0 auto 1.25rem auto;
+      filter: drop-shadow(0 10px 30px rgba(56, 189, 248, 0.3));
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .brand-logo:hover {
+      transform: scale(1.04);
+      filter: drop-shadow(0 14px 36px rgba(56, 189, 248, 0.45));
     }
 
     .topbar-pill {
@@ -398,6 +400,10 @@
     }
 
     @media (max-width: 640px) {
+      .brand-logo {
+        width: 190px;
+      }
+
       .container {
         padding: 1.5rem 1rem 2.8rem;
       }
@@ -417,11 +423,13 @@
 </head>
 <body>
   <main class="container">
-    <header class="topbar">
-      <a class="brand-mini" href="https://vlinformatica.ddns.net/" target="_blank" rel="noopener noreferrer">
-        <img src="logo.png" alt="VL Informática">
+    <header class="top-header">
+      <a class="brand-logo-link" href="https://vlinformatica.ddns.net/" target="_blank" rel="noopener noreferrer">
+        <img src="logo.png" alt="VL Informática" class="brand-logo">
       </a>
-      <span class="topbar-pill">🔔 Sistema VL Interfone</span>
+      <div>
+        <span class="topbar-pill">🔔 Sistema VL Interfone</span>
+      </div>
     </header>
 
     <section class="hero">
